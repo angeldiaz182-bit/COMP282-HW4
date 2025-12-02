@@ -33,10 +33,7 @@ public class ListStack<E> implements StackInt<E> {
      */
     @Override
     public E push(E obj) {
-        //if (size() >= capacity) {
-          //  throw new IllegalStateException("Stack is full! Can not push anymore");
-       // }
-            theData.add(obj);
+        theData.add(obj);
             return obj;
     }
 
@@ -178,10 +175,14 @@ public class ListStack<E> implements StackInt<E> {
         }
             return true;
         }
+
     public ListStack(int capacity) {
         this.theData = new ArrayList<>(capacity);
+        this.capacity = capacity;
+
         }
         }
+
 
 
 

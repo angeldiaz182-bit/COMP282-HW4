@@ -18,9 +18,9 @@ public class CSLinkedListDriver {
         //runLL5_RecentlyContacted();
         //runLL6_ShoppingListAddAfter();
         //runLL7_BusRouteStops();
-        //runLL8_EventScheduleSorted();
+        runLL8_EventScheduleSorted();
         //runLL9_BugTrackerRemoveById();
-        runLL10_PlaylistShuffleCopy();
+        //runLL10_PlaylistShuffleCopy();
     }
 
     // LL1 – Music Playlist Manager

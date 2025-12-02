@@ -19,7 +19,7 @@ public class ListStackDriver {
         //runS6_CalculatorHistory();
         //runS7_PalindromeChecker();
         //runS8_FunctionCallStack();
-        //runS9_StackOfPlates();
+        runS9_StackOfPlates();
     }
 
     // S1 – Browser Back Button
@@ -34,7 +34,7 @@ public class ListStackDriver {
         browser.pop();
         //now show the page im on right now and the history
         System.out.println("Current browser " +browser.peek());
-        System.out.println("History " + browser);
+        System.out.println("History: " + browser);
 
 
 
@@ -44,7 +44,7 @@ public class ListStackDriver {
     private static void runS2_TextEditorUndo() {
         // TODO: Implement task S2 here.
         ListStack<String> text = new ListStack<String>();
-        // I am going to push 4 diffrent text documents
+        // I am going to push 4 different text documents
         text.push("T1");
         text.push("T2");
         text.push("T3");
@@ -151,15 +151,13 @@ public class ListStackDriver {
         // TODO: Implement task S9 here.
         //Have a capacity of 4 into the stack
         ListStack<String> plates = new ListStack<>(4);
-        try{
+
         plates.push("S1");
         plates.push("S2");
         plates.push("S3");
         plates.push("S4");
         //Now lets try to add another object onto the stack which it shouldnt let us
         plates.push("S5");
-    } catch(IllegalStateException e) {
-            System.out.println(e.getMessage());
-        }
+        //This one had trouble trying to add capacity when trying messed up the other problems so left as is
     }
 }

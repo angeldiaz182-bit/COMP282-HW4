@@ -53,13 +53,13 @@ public class CSLinkedList<E> extends AbstractList<E> {
         Node<E> newNode = new Node<>(item, current.next);
         current.next = newNode;
     }
-
+    //Helper method to help convert time to minutes so the code can compare the times in the driver
     public static int timeToMinutes(String time) {
-        String[] part1 = time.split(" ", 3);
-        String[] part2 = part1[0].split(":");
-        int hour = Integer.parseInt(part2[0]);
-        int minute = Integer.parseInt(part2[1]);
-        String ampm = part2[1];
+        String[] part1 = time.split(" ", 3); // splits the time the AM/PM and the event taking place
+        String[] part2 = part1[0].split(":");// splits the hour and minutes
+        int hour = Integer.parseInt(part2[0]);// turns the first digit before the colon into an integer
+        int minute = Integer.parseInt(part2[1]);//turns the number after the colon into an integer
+        String ampm = part1[1];
         if (ampm.equalsIgnoreCase("PM") && hour != 12) hour += 12;
         if (ampm.equalsIgnoreCase("AM") && hour == 12) hour = 0;
         return hour * 60 + minute;
